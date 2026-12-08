@@ -57,8 +57,6 @@ $ python inference.py --cfg configs/inference/inference.yaml
 
 Bash scripts for the above commands can be found in the `scripts` directory.
 
-
-
 ## Citation
 If you find our work useful in your research, please consider to cite our paper:
 ```
@@ -71,3 +69,8 @@ If you find our work useful in your research, please consider to cite our paper:
   organization={Springer}
 }
 ```
+## License
+
+The code in this repository and the pre-trained models are released under the [Apache License 2.0](LICENSE). You may use them in any application, including commercial ones, provided you keep the license and the [NOTICE](NOTICE) file.
+
+If you use 3DGazeNet in your work, please cite our paper.

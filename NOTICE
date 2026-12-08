@@ -1,0 +1,16 @@
+3DGazeNet
+Copyright 2024 The 3DGazeNet Authors
+(Evangelos Ververas, Polydefkis Gkagkos, Jiankang Deng, Michail Christos Doukas,
+Jia Guo, Stefanos Zafeiriou)
+
+This product includes software and pre-trained models developed by the
+3DGazeNet authors: https://github.com/eververas/3DGazeNet
+
+The source code and the pre-trained gaze estimation models distributed with
+or for this project are licensed under the Apache License, Version 2.0.
+
+If you use 3DGazeNet in your research, please cite:
+
+  E. Ververas, P. Gkagkos, J. Deng, M. C. Doukas, J. Guo, S. Zafeiriou.
+  "3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from
+  Synthetic Views."
